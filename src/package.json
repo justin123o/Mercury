@@ -1,0 +1,15 @@
+{
+  "name": "mercury-lang",
+  "version": "1.0.0",
+  "description": "Next-Gen Edge Compilation Framework",
+  "type": "commonjs",
+  "bin": {
+    "mercury": "./bin/cli.js"
+  },
+  "dependencies": {
+    "tsx": "^4.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0"
+  }
+}

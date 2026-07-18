@@ -1,0 +1,26 @@
+# Mercury Visual Layout Controller
+state activeTab = 1
+state particleDensity = 50
+
+# Native compiler command to instantiate a background visual canvas
+init_canvas_background(particleDensity)
+
+# Functional recipe block to handle web navigation views
+fn selectTab(tabNumber) {
+    if (tabNumber is 1) {
+        set_visible_view("panel-overview")
+        set_hidden_view("panel-downloads")
+        print_io("Active Viewport: Overview System Matrix Loaded")
+    }
+    if (tabNumber is 2) {
+        set_visible_view("panel-downloads")
+        set_hidden_view("panel-overview")
+        print_io("Active Viewport: Release Pipeline Operational")
+    }
+    
+    activeTab = tabNumber
+    learn activeTab
+}
+
+# Default splash screen view state on boot execution pass
+selectTab(1)
